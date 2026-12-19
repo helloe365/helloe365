@@ -1692,6 +1692,10 @@
             {
               "contributionCount": 0,
               "date": "2026-12-18"
+            },
+            {
+              "contributionCount": 0,
+              "date": "2026-12-19"
             }
           ]
         }
@@ -1799,7 +1803,7 @@
     },
     {
       "description": "学习项目：基于 LangChain 独立实现 RAG 智能客服项目：完成文档向量化检索、ReAct 工具调用、动态提示词切换与 Streamlit 流式前端交互；引入 MD5+SQLite 机制实现知识库增量入库与去重。",
-      "forks_count": 0,
+      "forks_count": 1,
       "full_name": "helloe365/RagAgent",
       "html_url": "https://github.com/helloe365/RagAgent",
       "language": "Python",

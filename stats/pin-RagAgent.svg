@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" width="400" height="228" fill="none" role="img" font-family="-apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif">
 <title>RagAgent</title>
-<desc>让本地知识库支持检索问答；内容未变的文件不重复入库。1 stars, 0 forks. Source: https://github.com/helloe365/RagAgent</desc>
+<desc>让本地知识库支持检索问答；内容未变的文件不重复入库。1 stars, 1 forks. Source: https://github.com/helloe365/RagAgent</desc>
 <rect x="0.5" y="0.5" width="399" height="227" rx="12" fill="#1a1b27" stroke="#2a2e45" stroke-width="1"/>
 <text x="20" y="36" font-size="20" fill="#c0caf5" font-weight="600" text-anchor="start">RagAgent</text>
 <text x="20" y="96" font-size="16" fill="#c0caf5" font-weight="400" text-anchor="start">让本地知识库支持检索问答</text>
@@ -13,5 +13,5 @@
 <text x="292" y="162" font-size="16" fill="#bb9af7" font-weight="400" text-anchor="start">SQLite</text>
 <path d="M20 180h360" stroke="#2a2e45" stroke-width="1"/>
 <text x="20" y="208" font-size="16" fill="#9ece6a" font-weight="600" text-anchor="start">1 star</text>
-<text x="380" y="208" font-size="16" fill="#a9b1d6" font-weight="400" text-anchor="end">0 forks</text>
+<text x="380" y="208" font-size="16" fill="#a9b1d6" font-weight="400" text-anchor="end">1 fork</text>
 </svg>

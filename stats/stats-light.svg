@@ -10,7 +10,7 @@
 <text x="20" y="144" font-size="16" fill="#5c6b84" font-weight="400" text-anchor="start">Repos</text>
 <text x="184" y="144" font-size="20" fill="#48752c" font-weight="600" text-anchor="end">19</text>
 <text x="216" y="72" font-size="16" fill="#5c6b84" font-weight="400" text-anchor="start">Forks</text>
-<text x="380" y="72" font-size="20" fill="#48752c" font-weight="600" text-anchor="end">7</text>
+<text x="380" y="72" font-size="20" fill="#48752c" font-weight="600" text-anchor="end">8</text>
 <text x="216" y="108" font-size="16" fill="#5c6b84" font-weight="400" text-anchor="start">PRs / yr</text>
 <text x="380" y="108" font-size="20" fill="#48752c" font-weight="600" text-anchor="end">6</text>
 <text x="216" y="144" font-size="16" fill="#5c6b84" font-weight="400" text-anchor="start">Issues / yr</text>
