@@ -1,7 +1,7 @@
 {
   "contributions": {
     "contributionCalendar": {
-      "totalContributions": 198,
+      "totalContributions": 214,
       "weeks": [
         {
           "contributionDays": [
@@ -1690,14 +1690,18 @@
               "date": "2026-12-24"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 16,
               "date": "2026-12-25"
+            },
+            {
+              "contributionCount": 0,
+              "date": "2026-12-26"
             }
           ]
         }
       ]
     },
-    "totalCommitContributions": 170,
+    "totalCommitContributions": 186,
     "totalIssueContributions": 3,
     "totalPullRequestContributions": 6,
     "totalPullRequestReviewContributions": 1
